@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ІТ-аутсорсинг у Миколаєві | Обслуговування бізнесу — qb Software</title>
+    
+    <!-- Основні SEO мета-теги -->
+    <meta name="description" content="Комплексний ІТ-аутсорсинг у Миколаєві та онлайн по Україні. Абонентське обслуговування ПК, адміністрування серверів, міграція в хмару (Cloud VPS), 1С та підтримка бізнесу за договором SLA. 20 років досвіду.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="qb Software">
+    <link rel="canonical" href="https://qb.mk.ua/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- OpenGraph розмітка (для красивого прев'ю в Telegram, Viber, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="qb Software">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:url" content="https://qb.mk.ua/">
+    <meta property="og:title" content="ІТ-аутсорсинг у Миколаєві та онлайн — qb Software">
+    <meta property="og:description" content="Надійна ІТ-підтримка вашого бізнесу: обслуговування ПК, серверів, хмарних рішень та мереж за договором SLA. 20 років досвіду. Онлайн-калькулятор вартості.">
+    <meta property="og:image" content="https://qb.mk.ua/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ІТ-аутсорсинг у Миколаєві та онлайн — qb Software">
+    <meta name="twitter:description" content="Комплексне обслуговування комп'ютерів, серверів та хмарної інфраструктури бізнесу за договором SLA. 20 років досвіду.">
+    <meta name="twitter:image" content="https://qb.mk.ua/og-image.png">
+
+    <!-- Мікророзмітка Schema.org для локального бізнесу в Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "qb Software",
+      "url": "https://qb.mk.ua/",
+      "telephone": "+380981597714",
+      "email": "support@qb.mk.ua",
+      "description": "Комплексний ІТ-аутсорсинг у Миколаєві та онлайн по Україні: обслуговування комп'ютерів, серверів, хмарних сервісів та мережевої інфраструктури за договором SLA.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "вул. Погранична, 232",
+        "addressLocality": "Миколаїв",
+        "addressRegion": "Миколаївська область",
+        "addressCountry": "UA"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Миколаїв"
+        },
+        {
+          "@type": "Country",
+          "name": "Україна"
+        }
+      ],
+      "priceRange": "$$"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        qbgreen: {
+                            50: '#e6f7ed',
+                            100: '#c2ebd2',
+                            400: '#33c073',
+                            500: '#00B050',
+                            600: '#009040',
+                            700: '#007030',
+                            900: '#00401b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f8fafc; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Hide number input arrows */
+        input[type=number]::-webkit-inner-spin-button, 
+        input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        input[type=number] { -moz-appearance: textfield; }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-qbgreen-100 selection:text-qbgreen-900">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-qbgreen-500 rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-qbgreen-500/30">
+                        qb
+                    </div>
+                    <span class="font-bold text-xl text-slate-900 tracking-tight">qb Software</span>
+                </div>
+                <!-- Contacts / CTA -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="tel:0981597714" class="text-slate-600 hover:text-qbgreen-600 font-medium transition flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        (098) 159-77-14
+                    </a>
+                    <a href="#calculator" class="bg-qbgreen-500 hover:bg-qbgreen-600 text-white px-5 py-2.5 rounded-lg font-medium transition shadow-sm">
+                        Розрахувати вартість
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-20 pb-24 lg:pt-32 lg:pb-32 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://placehold.co/1920x1080/f8fafc/f8fafc')] bg-cover bg-center opacity-50"></div>
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-qbgreen-50 blur-3xl opacity-50 pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-qbgreen-50 text-qbgreen-600 text-sm font-semibold tracking-wide mb-6 border border-qbgreen-100">
+                IT-аутсорсинг у Миколаєві та онлайн • 20 років досвіду
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8 max-w-4xl mx-auto">
+                Надійна ІТ-підтримка <br class="hidden sm:block">вашого бізнесу
+            </h1>
+            <p class="mt-4 text-xl text-slate-600 max-w-2xl mx-auto mb-10">
+                Ми беремо на себе всі ІТ-задачі вашого підприємства, щоб ви могли зосередитися на його розвитку. Інвестиція у стабільність та кібербезпеку.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#calculator" class="bg-qbgreen-500 hover:bg-qbgreen-600 text-white px-8 py-4 rounded-xl font-semibold text-lg transition shadow-lg shadow-qbgreen-500/30 flex items-center justify-center gap-2">
+                    Розрахувати вартість
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </a>
+                <a href="#contacts" class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-8 py-4 rounded-xl font-semibold text-lg transition flex items-center justify-center">
+                    Безкоштовний аудит
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="py-20 bg-slate-50 border-y border-slate-100" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Що входить до нашого сервісу</h2>
+                <p class="text-lg text-slate-600">Комплексний підхід до обслуговування вашої інфраструктури: від налаштування мишки до міграції серверів у хмару.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-qbgreen-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Проактивна підтримка</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Регулярний моніторинг стану обладнання для запобігання збоям, планові візити та оперативне усунення інцидентів.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-qbgreen-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Робочі місця під ключ</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Налаштування ПК, ноутбуків, підключення периферії (принтери, сканери), швидка підготовка техніки для нових співробітників.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-qbgreen-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Системне адміністрування</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Підтримка локальних мереж, серверного обладнання, налаштування антивірусного захисту та надійних резервних копій (бекапів).</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-qbgreen-50 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Віддалена підтримка</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Супровід офісних програм та баз 1С, миттєві консультації для ваших співробітників через телефон, Telegram або AnyDesk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULATOR SECTION -->
+    <section class="py-24 bg-white" id="calculator">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Прозорий прайс-лист</h2>
+                <p class="text-lg text-slate-600">Розрахуйте вартість обслуговування вашої інфраструктури онлайн. Знижки застосовуються автоматично залежно від обсягу техніки.</p>
+            </div>
+
+            <!-- CALCULATOR WIDGET -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-slate-50 p-4 sm:p-8 rounded-3xl border border-slate-100 shadow-sm">
+                
+                <!-- Left Column: Inputs -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Plan Selection -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <h2 class="text-lg font-semibold text-slate-900 mb-4">1. Оберіть пакет обслуговування (SLA)</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="plan-container">
+                            <!-- Cards generated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Hardware Count -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <h2 class="text-lg font-semibold text-slate-900 mb-4">2. Вкажіть кількість техніки</h2>
+                        
+                        <div class="space-y-6">
+                            <!-- PCs -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-xl border border-slate-100 bg-slate-50/50">
+                                <div>
+                                    <label class="font-medium text-slate-900 block">Робочі місця (ПК / Ноутбуки)</label>
+                                    <span class="text-sm text-slate-500 block mt-1">Чим більше ПК, тим дешевше обслуговування одного.</span>
+                                </div>
+                                <div class="flex items-center bg-white rounded-lg border border-slate-200 p-1 shadow-sm shrink-0 w-32 justify-between">
+                                    <button onclick="updateCount('pcs', -1)" class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-slate-100 text-slate-600 transition active:scale-95">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.5 12h-15" /></svg>
+                                    </button>
+                                    <input type="number" id="pcs-input" value="10" min="0" max="500" class="w-10 text-center font-semibold text-slate-900 bg-transparent focus:outline-none" onchange="handleInputChange('pcs')">
+                                    <button onclick="updateCount('pcs', 1)" class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-slate-100 text-slate-600 transition active:scale-95">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Remote PCs (Subset) -->
+                            <div id="remote-pcs-container" class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-3 rounded-xl border border-slate-100 bg-white ml-0 sm:ml-6 border-l-4 border-l-qbgreen-400">
+                                <div>
+                                    <label class="font-medium text-slate-900 block">З них обслуговуються віддалено (шт.)</label>
+                                    <span class="text-sm text-slate-500 block mt-1">Техніка, що не потребує фізичних виїздів інженера.</span>
+                                </div>
+                                <div class="flex items-center bg-slate-50 rounded-lg border border-slate-200 p-1 shadow-sm shrink-0 w-32 justify-between">
+                                    <button onclick="updateCount('remotePcs', -1)" class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-slate-200 text-slate-600 transition active:scale-95">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.5 12h-15" /></svg>
+                                    </button>
+                                    <input type="number" id="remotePcs-input" value="0" min="0" max="500" class="w-10 text-center font-semibold text-slate-900 bg-transparent focus:outline-none" onchange="handleInputChange('remotePcs')">
+                                    <button onclick="updateCount('remotePcs', 1)" class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-slate-200 text-slate-600 transition active:scale-95">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Servers -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-xl border border-slate-100 bg-slate-50/50">
+                                <div>
+                                    <label class="font-medium text-slate-900 block">Сервери (Фізичні / Хмарні)</label>
+                                    <span class="text-sm text-slate-500 block mt-1">Адміністрування Windows Server, Linux, 1С.</span>
+                                </div>
+                                <div class="flex items-center bg-white rounded-lg border border-slate-200 p-1 shadow-sm shrink-0 w-32 justify-between">
+                                    <button onclick="updateCount('servers', -1)" class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-slate-100 text-slate-600 transition active:scale-95">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.5 12h-15" /></svg>
+                                    </button>
+                                    <input type="number" id="servers-input" value="1" min="0" max="50" class="w-10 text-center font-semibold text-slate-900 bg-transparent focus:outline-none" onchange="handleInputChange('servers')">
+                                    <button onclick="updateCount('servers', 1)" class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-slate-100 text-slate-600 transition active:scale-95">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Summary & SLA -->
+                <div class="lg:col-span-5 relative">
+                    <div class="bg-white rounded-2xl shadow-xl border border-qbgreen-100 overflow-hidden sticky top-24">
+                        <!-- Header -->
+                        <div class="bg-qbgreen-500 p-6 text-white text-center">
+                            <h3 class="text-qbgreen-50 font-medium text-sm uppercase tracking-wider mb-1">Орієнтовна вартість</h3>
+                            <div class="flex items-baseline justify-center gap-1">
+                                <span id="total-price" class="text-4xl md:text-5xl font-bold tracking-tight">0</span>
+                                <span class="text-xl font-medium text-qbgreen-100">грн / міс</span>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown -->
+                        <div class="p-6 border-b border-slate-100 bg-slate-50/50">
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between items-start gap-2">
+                                    <span class="text-slate-500" id="summary-pcs-text-container">Обслуговування ПК</span>
+                                    <span id="summary-pcs-total" class="font-medium text-slate-900 mt-0.5 whitespace-nowrap">0 грн</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-slate-500">Обслуговування <span id="summary-servers-count" class="font-semibold text-slate-700">0</span> Серверів</span>
+                                    <span id="summary-servers-total" class="font-medium text-slate-900 whitespace-nowrap">0 грн</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLA Information -->
+                        <div class="p-6 space-y-4">
+                            <h4 class="font-semibold text-slate-900 text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                                <svg class="w-4 h-4 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Умови сервісу (SLA): <span id="summary-plan-name" class="text-qbgreen-600">Стандарт</span>
+                            </h4>
+                            
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex justify-between items-start gap-4">
+                                    <span class="text-slate-500">Час реагування (макс.):</span>
+                                    <span id="sla-response" class="font-medium text-slate-900 text-right">до 3 годин</span>
+                                </li>
+                                <li class="flex justify-between items-start gap-4">
+                                    <span class="text-slate-500">Термінові виїзди (на місяць):</span>
+                                    <span id="sla-urgent" class="font-medium text-slate-900 text-right">4</span>
+                                </li>
+                                <li class="flex justify-between items-start gap-4">
+                                    <span class="text-slate-500">Планові візити (на місяць):</span>
+                                    <span id="sla-planned" class="font-medium text-slate-900 text-right">2</span>
+                                </li>
+                                <li class="flex justify-between items-start gap-4">
+                                    <span class="text-slate-500">Віддалена підтримка:</span>
+                                    <span id="sla-remote" class="font-medium text-slate-900 text-right">20</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Footer Action -->
+                        <div class="p-6 bg-slate-50 border-t border-slate-100">
+                            <button onclick="copyToClipboard()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 px-4 rounded-xl transition shadow-sm flex justify-center items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
+                                Скопіювати розрахунок
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLOUD SERVICES -->
+    <section class="py-20 bg-slate-900 text-white overflow-hidden relative">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-20 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-qbgreen-500 blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-blue-500 blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Хмарні сервіси та рішення (Cloud VPS)</h2>
+                    <p class="text-slate-300 text-lg leading-relaxed mb-8">
+                        Сучасний бізнес потребує гнучкості. Спираючись на європейські дата-центри, ми пропонуємо перенесення вашої 1С, баз даних та файлів у захищену хмару.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <div class="mt-1 bg-qbgreen-500/20 p-1 rounded-full"><svg class="w-5 h-5 text-qbgreen-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></div>
+                            <div>
+                                <strong class="block text-white">Абсолютна безпека</strong>
+                                <span class="text-slate-400 text-sm">Захист від вилучення серверів в офісі та втрати даних через відключення світла.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="mt-1 bg-qbgreen-500/20 p-1 rounded-full"><svg class="w-5 h-5 text-qbgreen-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></div>
+                            <div>
+                                <strong class="block text-white">Економія бюджету</strong>
+                                <span class="text-slate-400 text-sm">Нуль капітальних витрат на закупівлю дорогого заліза та його ремонт.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="mt-1 bg-qbgreen-500/20 p-1 rounded-full"><svg class="w-5 h-5 text-qbgreen-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></div>
+                            <div>
+                                <strong class="block text-white">Доступ 24/7 звідусіль</strong>
+                                <span class="text-slate-400 text-sm">Організуйте повноцінний віддалений офіс для своїх співробітників за 1 день.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 shadow-2xl">
+                    <h3 class="text-xl font-bold mb-4">Бажаєте мігрувати в хмару?</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Наші інженери проведуть аудит вашої інфраструктури, розрахують потужності Cloud VPS та перенесуть дані без зупинки бізнес-процесів.</p>
+                    
+                    <!-- Form -->
+                    <form action="https://formspree.io/f/mnppyedq" method="POST" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Ваше ім'я</label>
+                            <input type="text" name="name" required placeholder="Олександр" class="w-full px-4 py-3 border border-slate-600 rounded-xl focus:ring-2 focus:ring-qbgreen-500 focus:border-qbgreen-500 outline-none transition bg-slate-700 focus:bg-slate-600 text-white placeholder-slate-400">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Телефон або Telegram</label>
+                            <input type="text" name="contact" required placeholder="+38 (099) 000-00-00" class="w-full px-4 py-3 border border-slate-600 rounded-xl focus:ring-2 focus:ring-qbgreen-500 focus:border-qbgreen-500 outline-none transition bg-slate-700 focus:bg-slate-600 text-white placeholder-slate-400">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Ваше питання (необов'язково)</label>
+                            <textarea name="message" rows="3" placeholder="Потрібен аудит інфраструктури..." class="w-full px-4 py-3 border border-slate-600 rounded-xl focus:ring-2 focus:ring-qbgreen-500 focus:border-qbgreen-500 outline-none transition bg-slate-700 focus:bg-slate-600 resize-none text-white placeholder-slate-400"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-qbgreen-500 hover:bg-qbgreen-600 text-white font-semibold py-4 px-4 rounded-xl transition shadow-sm hover:shadow-md flex justify-center items-center gap-2 mt-2">
+                            Відправити заявку
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </button>
+                        <p class="text-xs text-slate-400 text-center mt-3">Натискаючи кнопку, ви даєте згоду на обробку даних.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACTS -->
+    <footer class="bg-slate-50 pt-16 pb-8 border-t border-slate-200" id="contacts">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+                <!-- Ліва частина з логотипом -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-qbgreen-500 rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-qbgreen-500/30">qb</div>
+                        <span class="font-bold text-2xl text-slate-900">qb Software</span>
+                    </div>
+                    <p class="text-slate-600 max-w-md">Ми гарантуємо якість роботи за договором SLA та несемо відповідальність за безпеку ваших даних. Ваш надійний ІТ-партнер.</p>
+                </div>
+                
+                <!-- Права частина з контактами -->
+                <div class="flex flex-col md:items-end">
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-center gap-3 hover:text-qbgreen-600 transition justify-start md:justify-end">
+                            <svg class="w-5 h-5 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <a href="tel:0981597714" class="font-semibold text-lg">(098) 159-77-14</a>
+                        </li>
+                        <li class="flex items-center gap-3 hover:text-qbgreen-600 transition justify-start md:justify-end">
+                            <svg class="w-5 h-5 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                            <a href="https://t.me/qbsoftware" target="_blank">Telegram: @qbsoftware</a>
+                        </li>
+                        <li class="flex items-center gap-3 hover:text-qbgreen-600 transition justify-start md:justify-end">
+                            <svg class="w-5 h-5 text-qbgreen-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <a href="mailto:support@qb.mk.ua">support@qb.mk.ua</a>
+                        </li>
+                        <li class="flex items-center gap-3 justify-start md:justify-end">
+                            <svg class="w-5 h-5 text-qbgreen-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>м. Миколаїв, вул. Погранична, 232</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-slate-400 text-sm border-t border-slate-200 pt-8">
+                &copy; 2006 - 2026 qb Software. Усі права захищено.
+                
+                <!-- SEO TEXT BLOCK -->
+                <p class="mt-4 text-xs text-slate-400/70 max-w-4xl mx-auto leading-relaxed">
+                    Комплексний ІТ-аутсорсинг у Миколаєві та по всій Україні з 20-річним досвідом роботи. Абонентське обслуговування комп'ютерної техніки, системне адміністрування фізичних серверів, безпечна міграція бізнесу в хмарні сервіси (Cloud VPS) та надійний кіберзахист. Професійна ІТ-підтримка підприємств з гарантією за договором SLA. Розрахуйте точну вартість послуг онлайн за допомогою нашого ІТ-калькулятора.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Toast (For Calculator) -->
+    <div id="toast" class="fixed bottom-5 right-5 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-800 text-white px-4 py-3 rounded-lg shadow-lg flex items-center gap-3 z-50">
+        <svg class="w-5 h-5 text-qbgreen-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+        <span>Розрахунок скопійовано у буфер обміну!</span>
+    </div>
+
+    <!-- Notification Toast (For Form) -->
+    <div id="toast-form" class="fixed bottom-5 right-5 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-800 text-white px-4 py-3 rounded-lg shadow-lg flex items-center gap-3 z-50">
+        <svg class="w-5 h-5 text-qbgreen-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+        <span>Дякуємо! Ваша заявка успішно відправлена.</span>
+    </div>
+
+    <!-- CALCULATOR SCRIPTS -->
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault(); 
+            
+            const form = event.target;
+            const data = new FormData(form);
+            const actionUrl = form.action;
+
+            const btn = form.querySelector('button[type="submit"]');
+            const originalBtnText = btn.innerHTML;
+            btn.innerHTML = 'Відправка...';
+            btn.disabled = true;
+
+            fetch(actionUrl, {
+                method: 'POST',
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    const toast = document.getElementById('toast-form');
+                    toast.classList.remove('translate-y-20', 'opacity-0');
+                    setTimeout(() => {
+                        toast.classList.add('translate-y-20', 'opacity-0');
+                    }, 4000);
+
+                    form.reset();
+                } else {
+                    alert("Сталася помилка при відправці. Будь ласка, спробуйте пізніше.");
+                }
+            }).catch(error => {
+                alert("Помилка мережі. Перевірте з'єднання з інтернетом.");
+            }).finally(() => {
+                btn.innerHTML = originalBtnText;
+                btn.disabled = false;
+            });
+        }
+
+        const plans = [
+            { id: 'remote', name: 'Віддалений', desc: 'Економний варіант без виїздів' },
+            { id: 'basic', name: 'Базовий', desc: 'Мінімум необхідного сервісу' },
+            { id: 'standard', name: 'Стандарт', desc: 'Оптимально для більшості', recommended: true },
+            { id: 'corporate', name: 'Корпоративний', desc: 'Максимальний пріоритет' }
+        ];
+
+        const pcPrices = {
+            tier1: [280, 350, 450, 550], // 1-5 PCs
+            tier2: [260, 320, 420, 520], // 6-10 PCs
+            tier3: [240, 290, 390, 490], // 11-20 PCs
+            tier4: [220, 260, 360, 460]  // 21+ PCs
+        };
+        const serverPrices = [1500, 2000, 2500, 3000];
+
+        const slas = [
+            { response: "до 6 годин", urgent: "погодинна оплата", planned: "1", remote: "10" },
+            { response: "до 4 годин", urgent: "2", planned: "1", remote: "15" },
+            { response: "до 3 годин", urgent: "4", planned: "2", remote: "20" },
+            { response: "до 2 годин", urgent: "необмежено", planned: "4", remote: "необмежено" }
+        ];
+
+        let state = { planIndex: 2, pcs: 10, remotePcs: 0, servers: 1 };
+
+        function init() {
+            renderPlans();
+            updateUI();
+        }
+
+        function renderPlans() {
+            const container = document.getElementById('plan-container');
+            container.innerHTML = '';
+            
+            plans.forEach((plan, index) => {
+                const isSelected = state.planIndex === index;
+                const card = document.createElement('div');
+                card.className = `relative cursor-pointer rounded-xl border-2 p-4 transition-all duration-200 ${
+                    isSelected ? 'border-qbgreen-500 bg-qbgreen-50/50 shadow-sm' : 'border-slate-100 bg-white hover:border-qbgreen-200 hover:bg-slate-50'
+                }`;
+                card.onclick = () => selectPlan(index);
+
+                const badge = plan.recommended && isSelected === false 
+                    ? `<div class="absolute -top-2.5 right-3 bg-qbgreen-100 text-qbgreen-700 text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border border-qbgreen-200">Хіт</div>` 
+                    : (isSelected ? `<div class="absolute -top-2.5 right-3 bg-qbgreen-500 text-white text-[10px] uppercase font-bold px-2 py-0.5 rounded-full">Обрано</div>` : '');
+
+                card.innerHTML = `
+                    ${badge}
+                    <div class="flex items-center justify-between mb-1">
+                        <h3 class="font-semibold ${isSelected ? 'text-qbgreen-700' : 'text-slate-800'}">${plan.name}</h3>
+                        <div class="w-4 h-4 rounded-full border-2 flex items-center justify-center ${isSelected ? 'border-qbgreen-500' : 'border-slate-300'}">
+                            ${isSelected ? '<div class="w-2 h-2 rounded-full bg-qbgreen-500"></div>' : ''}
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 leading-tight">${plan.desc}</p>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function selectPlan(index) {
+            state.planIndex = index;
+            renderPlans();
+            updateUI();
+        }
+
+        function updateCount(type, delta) {
+            let val = state[type] + delta;
+            if (val < 0) val = 0;
+            if (type === 'pcs' && val > 500) val = 500;
+            if (type === 'servers' && val > 50) val = 50;
+            if (type === 'remotePcs' && val > state.pcs) val = state.pcs; 
+            
+            state[type] = val;
+            document.getElementById(`${type}-input`).value = val;
+            
+            if (type === 'pcs' && state.remotePcs > state.pcs) {
+                state.remotePcs = state.pcs;
+                document.getElementById(`remotePcs-input`).value = state.remotePcs;
+            }
+            updateUI();
+        }
+
+        function handleInputChange(type) {
+            let val = parseInt(document.getElementById(`${type}-input`).value) || 0;
+            if (val < 0) val = 0;
+            if (type === 'remotePcs' && val > state.pcs) val = state.pcs;
+            
+            state[type] = val;
+            document.getElementById(`${type}-input`).value = val;
+            
+            if (type === 'pcs' && state.remotePcs > state.pcs) {
+                state.remotePcs = state.pcs;
+                document.getElementById(`remotePcs-input`).value = state.remotePcs;
+            }
+            updateUI();
+        }
+
+        function formatMoney(amount) {
+            return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+        }
+
+        function updateUI() {
+            const remotePcsContainer = document.getElementById('remote-pcs-container');
+            if (state.planIndex === 0) {
+                remotePcsContainer.style.display = 'none';
+                state.remotePcs = 0; 
+                document.getElementById('remotePcs-input').value = 0;
+            } else {
+                remotePcsContainer.style.display = 'flex';
+            }
+
+            let currentPcPrices = pcPrices.tier1;
+            if (state.pcs > 20) currentPcPrices = pcPrices.tier4;
+            else if (state.pcs > 10) currentPcPrices = pcPrices.tier3;
+            else if (state.pcs > 5) currentPcPrices = pcPrices.tier2;
+
+            const unitMainPcPrice = currentPcPrices[state.planIndex];
+            const unitRemotePcPrice = currentPcPrices[0];
+            const unitServerPrice = serverPrices[state.planIndex];
+
+            const mainPcs = state.pcs - state.remotePcs;
+            const totalMainPcs = mainPcs * unitMainPcPrice;
+            const totalRemotePcs = state.remotePcs * unitRemotePcPrice;
+            const totalPcs = totalMainPcs + totalRemotePcs;
+            const totalServers = state.servers * unitServerPrice;
+            const grandTotal = totalPcs + totalServers;
+
+            document.getElementById('total-price').innerText = formatMoney(grandTotal);
+            
+            const summaryPcsTextContainer = document.getElementById('summary-pcs-text-container');
+            if (state.remotePcs > 0) {
+                summaryPcsTextContainer.innerHTML = `<span class="font-semibold text-slate-700">${mainPcs}</span> ПК за тар. <span class="font-medium">${plans[state.planIndex].name}</span><br>
+                <span class="text-xs text-slate-400 mt-1 block">+ <span class="font-medium">${state.remotePcs}</span> ПК Віддалено</span>`;
+            } else {
+                summaryPcsTextContainer.innerHTML = `Обслуговування <span class="font-semibold text-slate-700">${state.pcs}</span> ПК`;
+            }
+
+            document.getElementById('summary-pcs-total').innerText = formatMoney(totalPcs) + " грн";
+            document.getElementById('summary-servers-count').innerText = state.servers;
+            document.getElementById('summary-servers-total').innerText = formatMoney(totalServers) + " грн";
+
+            const currentSla = slas[state.planIndex];
+            document.getElementById('summary-plan-name').innerText = plans[state.planIndex].name;
+            document.getElementById('sla-response').innerText = currentSla.response;
+            document.getElementById('sla-urgent').innerText = currentSla.urgent;
+            document.getElementById('sla-planned').innerText = currentSla.planned;
+            document.getElementById('sla-remote').innerText = currentSla.remote;
+        }
+
+        function copyToClipboard() {
+            const currentPlan = plans[state.planIndex].name;
+            let currentPcPrices = pcPrices.tier1;
+            if (state.pcs > 20) currentPcPrices = pcPrices.tier4;
+            else if (state.pcs > 10) currentPcPrices = pcPrices.tier3;
+            else if (state.pcs > 5) currentPcPrices = pcPrices.tier2;
+            
+            const mainPcs = state.pcs - state.remotePcs;
+            const totalMainPcs = mainPcs * currentPcPrices[state.planIndex];
+            const totalRemotePcs = state.remotePcs * currentPcPrices[0];
+            const totalServers = state.servers * serverPrices[state.planIndex];
+            const total = totalMainPcs + totalRemotePcs + totalServers;
+
+            let pcsText = `Робочих місць: ${state.pcs}`;
+            if (state.remotePcs > 0) {
+                pcsText += ` (з них ${mainPcs} - ${currentPlan}, ${state.remotePcs} - Віддалений)`;
+            }
+
+            const textToCopy = `Розрахунок ІТ-обслуговування (qb Software)
+Пакет: ${currentPlan}
+${pcsText}
+Серверів: ${state.servers}
+--------------------------
+Вартість: ${formatMoney(total)} грн / міс.
+
+Зв'яжіться з нами: (098) 159-77-14 | @qbsoftware`;
+
+            const el = document.createElement('textarea');
+            el.value = textToCopy;
+            el.setAttribute('readonly', '');
+            el.style.position = 'absolute';
+            el.style.left = '-9999px';
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+
+            const toast = document.getElementById('toast');
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        window.onload = init;
+    </script>
+</body>
+</html>
